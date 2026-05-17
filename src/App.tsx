@@ -19,10 +19,7 @@ function sectionProgress(el: HTMLElement | null): number {
 
 function set(id: string, prop: string, val: string) {
   const el = document.getElementById(id);
-  if (el) (el.style as Record<string, string>)[prop] = val;
-}
-function setProp(id: string, prop: string, val: string) {
-  document.getElementById(id)?.style.setProperty(prop, val);
+  if (el) (el.style as unknown as Record<string, string>)[prop] = val;
 }
 
 // ─── Laptop CSS mockup ────────────────────────────────────────────────────────
